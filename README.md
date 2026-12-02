@@ -1,0 +1,1 @@
+# Shrinkflation-detector
